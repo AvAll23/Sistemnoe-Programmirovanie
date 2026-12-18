@@ -5,6 +5,6 @@
 Практическая 3 - [НАЖМИТЕ](https://github.com/AvAll23/Sistemnoe-Programmirovanie/tree/PR_3)  
 Практическая 4 - [НАЖМИТЕ](https://github.com/AvAll23/Sistemnoe-Programmirovanie/tree/PR_4)  
 Практическая 5 - [НАЖМИТЕ](https://github.com/AvAll23/Sistemnoe-Programmirovanie/tree/PR_5)  
-Практическая 6 -  
-Практическая 7 -  
+Практическая 6 - на мудле  
+Практическая 7 - [НАЖМИТЕ](https://github.com/AvAll23/Sistemnoe-Programmirovanie/tree/PR_6)  
 Практическая 8 -  
